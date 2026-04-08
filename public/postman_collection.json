@@ -1,0 +1,33 @@
+{
+  "info": {
+    "name": "Helene Vibe API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Telegram send-message",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"type\": \"lead\",\n  \"name\": \"Test\",\n  \"contact\": \"@user\",\n  \"message\": \"Hello\"\n}"
+        },
+        "url": "{{baseUrl}}/api/telegram/send-message"
+      }
+    },
+    {
+      "name": "PDF generate-quote",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"client\": \"ACME\",\n  \"lines\": [{\"label\": \"MVP\", \"amount\": 50000}],\n  \"total\": 50000\n}"
+        },
+        "url": "{{baseUrl}}/api/pdf/generate-quote"
+      }
+    }
+  ],
+  "variable": [{ "key": "baseUrl", "value": "http://localhost:3000" }]
+}

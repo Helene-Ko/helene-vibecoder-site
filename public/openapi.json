@@ -1,0 +1,19 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Helene Vibe API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/telegram/send-message": {
+      "post": {
+        "summary": "Telegram notify"
+      }
+    },
+    "/api/pdf/generate-quote": {
+      "post": {
+        "summary": "PDF quote"
+      }
+    }
+  }
+}
